@@ -1,6 +1,6 @@
 # Hithursan Navaretnarasa | Developer Portfolio
 
-AI & Automation Developer | BICT (Hons) Undergraduate, Uva Wellassa University of Sri Lanka
+AI & Automation Developer 
 
 [![React](https://img.shields.io/badge/React-19-black?style=flat-square&logo=react)](https://react.dev/)
 [![Vite](https://img.shields.io/badge/Vite-6.0-black?style=flat-square&logo=vite)](https://vitejs.dev/)
