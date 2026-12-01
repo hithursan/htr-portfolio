@@ -43,12 +43,13 @@ export default function Contact() {
           Accept: "application/json"
         },
         body: JSON.stringify({
-          access_key: accessKey,
-          name: formData.name,
-          email: formData.email,
-          subject: `Portfolio Inquiry: ${formData.subject || 'New Message'}`,
-          message: formData.message,
-          from_name: formData.name,
+        access_key: accessKey,
+        name: formData.name,
+        email: formData.email,
+        replyto: formData.email, 
+        subject: `[Portfolio Inquiry] ${formData.subject || 'New Message from Client'}`,
+        message: formData.message,
+        from_name: "Hithursan Portfolio Dispatcher", 
         })
       });
 

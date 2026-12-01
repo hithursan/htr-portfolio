@@ -132,7 +132,7 @@ export default function Navbar() {
   rel="noopener noreferrer"
   whileHover={{ scale: 1.05 }}
   whileTap={{ scale: 0.95 }}
-  className="px-6 py-3 rounded-xl border border-[#00FF88]/40 bg-[#00FF88]/5 hover:bg-[#00FF88]/15 text-[#00FF88] font-mono text-sm font-semibold transition-all flex items-center justify-center gap-2 shadow-[0_0_15px_rgba(0,255,136,0.1)] hover:shadow-[0_0_20px_rgba(0,255,136,0.25)]"
+  className="hidden md:inline-flex px-6 py-3 rounded-xl border border-[#00FF88]/40 bg-[#00FF88]/5 hover:bg-[#00FF88]/15 text-[#00FF88] font-mono text-sm font-semibold transition-all flex items-center justify-center gap-2 shadow-[0_0_15px_rgba(0,255,136,0.1)] hover:shadow-[0_0_20px_rgba(0,255,136,0.25)]"
 >
   Explore CV ↗
 </motion.a>

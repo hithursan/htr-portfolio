@@ -239,7 +239,7 @@ export default function Hero() {
 
             <motion.div
               variants={itemVariants}
-              className="grid grid-cols-3 gap-2 mt-4 md:hidden"
+              className="hidden sm:grid grid-cols-3 gap-2 mt-4 md:hidden"
             >
               {STATS.map((s) => (
                 <div
