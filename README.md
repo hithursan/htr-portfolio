@@ -153,3 +153,6 @@ This project is open-source software licensed under the MIT License.
 **Hithursan Navaretnarasa**
 
 ---
+<div align="center" font-wight=800>
+Crafted with ❤️ for the modern connoisseu#
+</div>
