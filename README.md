@@ -148,6 +148,11 @@ npm or pnpm package manager
 ## License
 This project is open-source software licensed under the MIT License.
 
+## Live Demo
+```bash
+https://htr-portfolio-gikk.vercel.app/
+```
+
 ##  Author
 
 **Hithursan Navaretnarasa**
