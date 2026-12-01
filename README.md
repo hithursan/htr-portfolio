@@ -111,25 +111,31 @@ portfolio/
 ```
 ## Local Development Workflow
 ### Prerequisites
-<ul><li>Node.js (v18.0.0 or higher recommended)
-</li><li>npm or pnpm package manager</li>
+```bash
+Node.js (v18.0.0 or higher recommended)
+npm or pnpm package manager
+```
 
 ### Installation
-<ol><li>Clone the remote repository:<br><em>
-git clone https://github.com/hithursan/portfolio.git <br>
-cd portfolio </em>
-</li><br>
-<li>Install all dependencies:<br>
-<em>npm install</em></li><br>
-<li>Configure Environment Variables:<br>
-Create a .env file in the root directory:<br><em>cp .env.example .env</em><br><br>
-Populate the environment variable with your Web3Forms access key:
-<em>VITE_WEB3FORMS_ACCESS_KEY=your_access_key_here</em>
-</li><br>
-<li>Launch the local development server:<br><em>npm run dev </em>
-The application will be accessible at http://localhost:5173.</li><br>
-<li>Generate production build:<br>
-<em>npm run build</em></li></ol>
+1. Clone the remote repository:
+> git clone https://github.com/hithursan/portfolio.git<br>
+> cd portfolio 
+
+2. Install all dependencies:
+> npm install
+
+3. Configure Environment Variables:
+ **Create a .env file in the root directory:**
+>cp .env.example .env
+**Populate the environment variable with your Web3Forms access key:**
+>VITE_WEB3FORMS_ACCESS_KEY=your_access_key_here
+
+4. Launch the local development server:
+> npm run dev
+
+5. The application will be accessible at http://localhost:5173.
+> Generate production build:
+> npm run build
 
 ## Security and Privacy Guidelines
 <ul>
@@ -139,7 +145,11 @@ The application will be accessible at http://localhost:5173.</li><br>
 <li>Form Sanitization: Form input payloads are sanitized prior to JSON transport.</li>
 </ul>
 
-Author: Hithursan Navaretnarasa
-
 ## License
 This project is open-source software licensed under the MIT License.
+
+##  Author
+
+**Hithursan Navaretnarasa**
+
+---
