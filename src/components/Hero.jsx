@@ -97,7 +97,7 @@ export default function Hero() {
         HITHURSAN
       </motion.h1>
 
-        <div className="relative z-20 flex justify-between items-start px-4 sm:px-10 md:px-16 pt-16 sm:pt-4">
+        <div className="relative z-20 hidden sm:flex justify-between items-start px-4 sm:px-10 md:px-16 pt-3 sm:pt-4">
         <div className="flex flex-col gap-0.5">
           <span
             className="text-[10px] sm:text-xs font-semibold tracking-[0.14em]"
