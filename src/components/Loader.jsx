@@ -79,8 +79,6 @@ export default function Loader({ onDone }) {
           exit={{ opacity: 0, scale: 1.05 }}
           transition={{ duration: 0.5, ease: "easeInOut" }}
         >
-          {/* Mobile-only: font size + letter gap fix, hide countdown. */}
-          {/* Layout properties illa — adhunaala framer motion animation break aagadhu */}
           <style>{`
             @media (max-width: 767px) {
               .ld-word {
