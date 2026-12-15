@@ -86,8 +86,7 @@ export default function Hero() {
         initial={{ opacity: 0, scaleY: 1.1 }}
         animate={{ opacity: 0.16, scaleY: 1.35 }}
         transition={{ duration: 0.8, ease: "easeOut" }}
-        className="absolute top-[12%] sm:top-[8%] left-0 right-0 flex items-start justify-center select-none pointer-events-none whitespace-nowrap z-0"
-        style={{
+className="absolute top-[15%] sm:top-[8%] left-0 right-0 flex items-start justify-center select-none pointer-events-none whitespace-nowrap z-0"        style={{
           fontFamily: "'Anton', sans-serif",
           fontSize: "clamp(4.5rem, 18vw, 20rem)",
           letterSpacing: "0.02em",
@@ -98,7 +97,7 @@ export default function Hero() {
         HITHURSAN
       </motion.h1>
 
-      <div className="relative z-20 flex justify-between items-start px-4 sm:px-10 md:px-16 pt-3 sm:pt-4">
+        <div className="relative z-20 flex justify-between items-start px-4 sm:px-10 md:px-16 pt-16 sm:pt-4">
         <div className="flex flex-col gap-0.5">
           <span
             className="text-[10px] sm:text-xs font-semibold tracking-[0.14em]"
@@ -202,7 +201,7 @@ export default function Hero() {
 
             <motion.div
               variants={itemVariants}
-              className="flex items-center gap-2.5 mt-4 sm:mt-5"
+              className="hidden sm:flex items-center gap-2.5 mt-4 sm:mt-5"
             >
               <motion.a
                 href="#projects"
