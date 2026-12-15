@@ -55,9 +55,6 @@ export default function Navbar() {
     }
   };
 
-  /* ============================================================
-     DESKTOP (md+): small centered capsule with nav links only
-     ============================================================ */
   return (
     <motion.nav
       initial={{ y: -10, opacity: 0 }}
@@ -66,7 +63,6 @@ export default function Navbar() {
       className="fixed top-4 left-0 right-0 z-50 flex justify-center px-4"
       style={{ fontFamily: "'Space Grotesk', sans-serif" }}
     >
-      {/* Desktop capsule pill — links only, small */}
       <motion.div
         variants={navContainerVariants}
         initial="hidden"
@@ -109,9 +105,6 @@ export default function Navbar() {
         ))}
       </motion.div>
 
-      {/* ============================================================
-         MOBILE (<md): top bar with HTR + hamburger icon
-         ============================================================ */}
       <div
         className="flex md:hidden w-full items-center justify-between rounded-full px-5"
         style={{
@@ -157,13 +150,9 @@ export default function Navbar() {
         </button>
       </div>
 
-      {/* ============================================================
-         MOBILE: left side drawer (valakkam poola slide in)
-         ============================================================ */}
       <AnimatePresence>
         {mobileOpen && (
           <>
-            {/* Dark backdrop overlay */}
             <motion.div
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
@@ -174,7 +163,6 @@ export default function Navbar() {
               onClick={() => setMobileOpen(false)}
             />
 
-            {/* Left slide-in drawer */}
             <motion.div
               initial={{ x: "-100%" }}
               animate={{ x: 0 }}
@@ -190,7 +178,6 @@ export default function Navbar() {
                 overflowY: "auto",
               }}
             >
-              {/* Drawer header */}
               <div
                 className="flex items-center justify-between px-5 py-5 flex-shrink-0"
                 style={{ borderBottom: "1px solid #1E2A23" }}
@@ -218,7 +205,6 @@ export default function Navbar() {
                 </button>
               </div>
 
-              {/* Nav links with stagger animation */}
               <div className="flex flex-col px-4 py-4 gap-1 flex-1">
                 {NAV_LINKS.map((link, idx) => (
                   <motion.button
@@ -256,7 +242,6 @@ export default function Navbar() {
                 ))}
               </div>
 
-              {/* Explore CV button at bottom */}
               <div
                 className="px-4 pb-6 pt-2 flex-shrink-0"
                 style={{ borderTop: "1px solid #1E2A23" }}
