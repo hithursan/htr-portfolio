@@ -86,7 +86,7 @@ export default function Hero() {
         initial={{ opacity: 0, scaleY: 1.1 }}
         animate={{ opacity: 0.16, scaleY: 1.35 }}
         transition={{ duration: 0.8, ease: "easeOut" }}
-className="absolute top-[15%] sm:top-[8%] left-0 right-0 flex items-start justify-center select-none pointer-events-none whitespace-nowrap z-0"        style={{
+          className="absolute top-[25%] sm:top-[8%] left-0 right-0 flex items-start justify-center select-none pointer-events-none whitespace-nowrap z-0"        style={{
           fontFamily: "'Anton', sans-serif",
           fontSize: "clamp(4.5rem, 18vw, 20rem)",
           letterSpacing: "0.02em",
