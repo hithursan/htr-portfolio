@@ -4,12 +4,12 @@ import { motion, AnimatePresence } from "framer-motion";
 const FINAL_WORD = "HITHURSAN".split("").map((char, id) => ({ id, char }));
 
 const STAGES = [
-  [0, 2, 5],                     
-  [0, 1, 2, 5],                   
-  [0, 1, 2, 3, 5],               
-  [0, 1, 2, 3, 4, 5],            
-  [0, 1, 2, 3, 4, 5, 6],         
-  [0, 1, 2, 3, 4, 5, 6, 7],       
+  [0, 2, 5],
+  [0, 1, 2, 5],
+  [0, 1, 2, 3, 5],
+  [0, 1, 2, 3, 4, 5],
+  [0, 1, 2, 3, 4, 5, 6],
+  [0, 1, 2, 3, 4, 5, 6, 7],
   [0, 1, 2, 3, 4, 5, 6, 7, 8],
 ];
 
@@ -47,7 +47,7 @@ export default function Loader({ onDone }) {
   const [isDone, setIsDone] = useState(false);
 
   useEffect(() => {
-    const totalDuration = 5000; // ms (2s)
+    const totalDuration = 5000;
     const steps = 100;
     const stepTime = totalDuration / steps;
     let current = 0;
@@ -79,9 +79,23 @@ export default function Loader({ onDone }) {
           exit={{ opacity: 0, scale: 1.05 }}
           transition={{ duration: 0.5, ease: "easeInOut" }}
         >
+          {/* Mobile-only: font size + letter gap fix, hide countdown. */}
+          {/* Layout properties illa — adhunaala framer motion animation break aagadhu */}
+          <style>{`
+            @media (max-width: 767px) {
+              .ld-word {
+                font-size: 13vw !important;
+                letter-spacing: 0.02em !important;
+              }
+              .ld-count {
+                display: none !important;
+              }
+            }
+          `}</style>
+
           <motion.div
             layout
-            className="flex items-center justify-center"
+            className="ld-word flex items-center justify-center"
             style={{
               fontFamily: "'Anton', sans-serif",
               fontSize: "clamp(5.0rem, 24vw, 15rem)",
@@ -111,7 +125,7 @@ export default function Loader({ onDone }) {
           </motion.div>
 
           <div
-            className="absolute bottom-16 right-16 sm:bottom-2 sm:right-2 flex"
+            className="ld-count absolute bottom-16 right-16 sm:bottom-2 sm:right-2 flex"
             style={{
               fontFamily: "'Anton', sans-serif",
               fontSize: "clamp(1.8rem, 8vw, 9rem)",
