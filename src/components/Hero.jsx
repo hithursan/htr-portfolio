@@ -113,8 +113,8 @@ export default function Hero() {
             DEVELOPER
           </span>
         </div>
-        <span
-          className="text-[9px] sm:text-xs font-semibold tracking-[0.08em] bg-[rgba(5,8,6,0.6)] px-2.5 py-1 rounded-full border border-[#1E2A23] backdrop-blur-sm"
+           <span
+          className="text-[9px] sm:text-xs font-semibold tracking-[0.08em] bg-[rgba(5,8,6,0.6)] px-2.5 py-1 backdrop-blur-sm"
           style={{ color: "#00FF88", fontFamily: "'Space Grotesk', sans-serif" }}
         >
           OPEN TO INTERNSHIPS & FREELANCE
@@ -234,6 +234,30 @@ export default function Hero() {
                 whileTap={{ scale: 0.98 }}
               >
                 Contact Me
+              </motion.a>
+
+              <motion.a
+                href="/resume.pdf"
+                download="Hithursan_Navaretnarasa_CV.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center rounded-full text-xs sm:text-sm font-semibold transition-transform"
+                style={{
+                  color: "#00FF88",
+                  backgroundColor: "rgba(0,255,136,0.05)",
+                  fontFamily: "'Space Grotesk', sans-serif",
+                  height: "40px",
+                  padding: "0 18px",
+                  border: "1px solid rgba(0,255,136,0.4)",
+                }}
+                whileHover={{
+                  y: -2,
+                  boxShadow: "0 0 16px rgba(0,255,136,0.2)",
+                  backgroundColor: "rgba(0,255,136,0.12)",
+                }}
+                whileTap={{ scale: 0.98 }}
+              >
+                Explore CV ↗
               </motion.a>
             </motion.div>
 
